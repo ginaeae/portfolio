@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>쥬니어치과네트워크 상세 리포트 | 강신애 포트폴리오</title>
+<meta name="description" content="네트워크 페이지와 17개 지점 사이트를 공통 스킨으로 구축해 지점당 제작 기간을 3일에서 반나절로 줄인 사례">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a href="#main" class="skipNav">본문 바로가기</a>
+
+<header class="header" id="header">
+  <div class="inner">
+    <h1 class="logo"><a href="index.html"><span class="logoMark" aria-hidden="true">K</span>Career Report</a></h1>
+    <button type="button" class="menuBtn" aria-controls="gnb" aria-expanded="false"><span class="blind">메뉴 열기</span><i></i><i></i><i></i></button>
+    <nav class="gnb" id="gnb" aria-label="주요 메뉴">
+      <ul>
+        <li><a href="index.html#summary">리포트</a></li>
+        <li><a href="index.html#works">프로젝트</a></li>
+        <li><a href="index.html#asset">기술 자산</a></li>
+        <li><a href="index.html#lab">Lab</a></li>
+        <li><a href="index.html#contact">연결하기</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="inner dtWrap">
+  <section class="sec_dtHead">
+    <a href="index.html#works" class="backLink">연결된 프로젝트</a>
+    <div class="s-card dtSummary" data-reveal>
+      <span class="caseBadge">CASE 01 · 상세 리포트</span>
+      <h2 class="dtTit">쥬니어치과네트워크</h2>
+      <p class="s-sub-txt">17개 지점 사이트를 공통 스킨으로 설계해<br class="m_cont_768"> 지점당 제작 기간을 줄였습니다.</p>
+      <div class="dtMetric">
+        <p class="metricLabel">지점당 제작 기간</p>
+        <p class="metricNum isUp">3일 → 반나절 <span class="rate">-83%</span></p>
+      </div>
+      <dl class="metaList">
+        <div><dt>기간</dt><dd>2025</dd></div>
+        <div><dt>범위</dt><dd>네트워크 페이지 + 17개 지점</dd></div>
+        <div><dt>역할</dt><dd>퍼블리싱 · 그누보드 구축</dd></div>
+        <div><dt>기술</dt><dd>HTML5, CSS3, jQuery, Gnuboard</dd></div>
+      </dl>
+      <a href="http://www.juniordental.kr/" class="s-btn s-btn-fill liveBtn" target="_blank" rel="noopener">라이브 사이트 보기</a>
+    </div>
+    <div class="dtThumb" data-reveal><img src="images/work01.png" alt="쥬니어치과네트워크 메인 화면"></div>
+  </section>
+
+  <section class="sec_dtCont" aria-label="프로젝트 진행 과정">
+    <ol class="stepList">
+      <li class="s-card" data-reveal>
+        <h3 class="stepTit"><span>01</span>상황</h3>
+        <p>네트워크 대표 페이지와 17개 지점 사이트를 함께 구축해야 했습니다. 첫 지점 하나를 만드는 데 3일이 걸렸습니다.</p>
+      </li>
+      <li class="s-card" data-reveal>
+        <h3 class="stepTit"><span>02</span>문제</h3>
+        <p>남은 16개 지점을 같은 방식으로 만들면 일정이 맞지 않았고, 지점마다 조금씩 다르게 만들어져 품질이 흔들릴 위험이 있었습니다.</p>
+      </li>
+      <li class="s-card" data-reveal>
+        <h3 class="stepTit"><span>03</span>해결</h3>
+        <p>모든 지점에 똑같이 들어가는 레이아웃과 지점마다 바뀌는 정보를 나눠 공통 스킨으로 묶고, 따로 요청한 지점에만 전용 섹션을 1~2개 추가했습니다.</p>
+        <!-- <p>[지점별 정보를 어떻게 처리했는지 한 줄 추가: 관리자 입력, 설정 파일 분리 등]</p> -->
+        <div class="structBox" aria-label="공통 스킨 구조도">
+          <div class="structCommon">
+            <p class="structLabel">공통 스킨</p>
+            <ul>
+              <li>헤더 · GNB</li>
+              <li>메인 레이아웃</li>
+              <li>게시판 스킨</li>
+              <li>푸터</li>
+            </ul>
+          </div>
+          <p class="structArrow" aria-hidden="true">+</p>
+          <div class="structBranch">
+            <p class="structLabel">지점별 정보</p>
+            <ul class="branchList">
+              <li>지점 01</li><li>지점 02</li><li class="isCustom">지점 03</li><li>지점 04</li><li>지점 05</li><li>지점 06</li>
+              <li class="isCustom">지점 07</li><li>지점 08</li><li>지점 09</li><li>지점 10</li><li>지점 11</li><li>지점 12</li>
+              <li>지점 13</li><li class="isCustom">지점 14</li><li>지점 15</li><li>지점 16</li><li>지점 17</li>
+            </ul>
+            <p class="structNote"><i aria-hidden="true"></i>전용 섹션 1~2개 추가 지점 </p>
+          </div>
+        </div>
+      </li>
+      <li class="s-card" data-reveal>
+        <h3 class="stepTit"><span>04</span>결과</h3>
+        <ul class="resultList">
+          <li><p class="metricLabel">지점당 제작 기간</p><p class="metricNum">3일 <span class="point-blue">→ 반나절</span></p></li>
+          <li><p class="metricLabel">같은 구조로 오픈한 지점</p><p class="metricNum">17<span class="point-blue">개</span></p></li>
+        </ul>
+      </li>
+      <li class="s-card" data-reveal>
+        <h3 class="stepTit"><span>05</span>배운 점</h3>
+        <p>이 프로젝트 이후 새 작업을 시작할 때 섹션별로 스타일 범위를 나누고, 타이틀과 본문처럼 자주 쓰는 스타일은 공통 클래스로 먼저 정리해 두는 기준이 생겼습니다.</p>
+      </li>
+    </ol>
+
+    <!-- <a href="index.html#works" class="s-card nextLink">
+      <span class="s-label">NEXT CASE</span>
+      <strong>벤자민클리닉</strong>
+    </a> -->
+    <p class="footer">&copy; 2026 Kang Shinae. 이 사이트는 실제 서비스가 아닌 포트폴리오용 가상 리포트 UI입니다.</p>
+  </section>
+</main>
+
+<script src="js/common.js"></script>
+</body>
+</html>
